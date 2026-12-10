@@ -1,0 +1,9 @@
+{
+  "name": "Diario Intelligente",
+  "short_name": "Diario",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f5",
+  "theme_color": "#17232b",
+  "lang": "it"
+}
