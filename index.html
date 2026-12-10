@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17232b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Diario Intelligente</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><div><p class="eyebrow">IL TUO SPAZIO PERSONALE</p><h1>Diario <span>Intelligente</span></h1></div><div class="date-pill" id="todayLabel"></div></header>
+  <main>
+    <section class="hero card"><div class="hero-copy"><p class="eyebrow">LA TUA GIORNATA</p><h2>Racconta.<br>Il diario prende forma.</h2><p>Registra una nota durante il giorno oppure raccogli tutto nel riepilogo serale.</p></div>
+      <div class="mic-wrap"><button id="recordBtn" class="mic-button" aria-label="Avvia registrazione"><span id="micIcon">●</span></button><span id="recordStatus">Pronto a registrare</span></div>
+      <div class="record-actions"><button id="stopBtn" class="button secondary" disabled>Termina registrazione</button></div><p class="privacy-note"><span>●</span> Le registrazioni restano su questo dispositivo.</p>
+    </section>
+    <section class="section-head"><div><p class="eyebrow">APPUNTI DELLA GIORNATA</p><h2>Aggiungi al diario</h2></div></section>
+    <section class="card editor"><label for="noteTitle">Titolo (facoltativo)</label><input id="noteTitle" type="text" placeholder="Es. Sopralluogo cantiere Firenze"><label for="noteText">Racconta cosa hai fatto</label><textarea id="noteText" rows="5" placeholder="Puoi scrivere oppure usare la dettatura della tastiera iPhone. Non serve seguire un ordine: ci penserà il diario a raggruppare gli argomenti."></textarea><div class="editor-footer"><span id="charCount">0 caratteri</span><button id="saveNoteBtn" class="button primary">Salva nel diario</button></div></section>
+    <section class="section-head"><div><p class="eyebrow">MEMORIA QUOTIDIANA</p><h2>Diario di oggi</h2></div><span class="count" id="entryCount">0</span></section>
+    <section id="journalList" class="journal-list"><div class="empty card" id="emptyState"><div class="empty-icon">✦</div><h3>La tua giornata inizia qui</h3><p>Le note e le registrazioni salvate compariranno in questa sezione, ordinate per argomento.</p></div></section>
+    <section class="section-head"><div><p class="eyebrow">ARCHIVIO</p><h2>Le giornate precedenti</h2></div></section><section id="archiveList" class="archive-list"></section>
+    <section class="tools-row"><button id="exportBtn" class="button secondary">Esporta archivio</button><button id="importBtn" class="button secondary">Importa archivio</button><input id="importFile" type="file" accept="application/json" hidden></section>
+    <p class="footnote">Versione prototipo: i dati sono conservati nel browser di questo iPhone. Esporta periodicamente una copia di sicurezza.</p>
+  </main>
+  <nav class="bottom-nav"><a class="active" href="#todayLabel"><span>⌂</span> Oggi</a><a href="#archiveList"><span>▤</span> Archivio</a><a href="#noteText"><span>＋</span> Nuova nota</a></nav>
+  <script src="app.js"></script>
+</body></html>
