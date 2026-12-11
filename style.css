@@ -9,3 +9,6 @@
 .topic-heading h3{font-size:14px;margin:0;color:#426b5b}
 .topic-total{font-size:10px;color:var(--muted);background:#edf1ef;border-radius:20px;padding:5px 8px}
 .topic-group .entry{margin-bottom:9px}
+
+.chatgpt-button{grid-column:1/-1;background:#233b36;color:#fff;padding:15px;font-size:13px;letter-spacing:.1px}
+.chatgpt-button:disabled{opacity:.4}
