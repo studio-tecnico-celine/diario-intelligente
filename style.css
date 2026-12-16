@@ -21,3 +21,7 @@
 .inline-note-text:focus{border-color:#6e9a85;box-shadow:0 0 0 3px #6e9a851c}
 .inline-editor-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
 .inline-save{background:#426b5b;color:white}
+
+/* Evita lo zoom automatico di Safari iOS durante la modifica inline */
+.entry-text-editable{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.inline-note-text{font-size:16px!important;touch-action:pan-y;-webkit-user-select:text;user-select:text}
