@@ -12,3 +12,12 @@
 
 .chatgpt-button{grid-column:1/-1;background:#233b36;color:#fff;padding:15px;font-size:13px;letter-spacing:.1px}
 .chatgpt-button:disabled{opacity:.4}
+
+/* Modifica diretta delle note: tocca il testo per aprire un campo multilinea */
+.entry-text-editable{white-space:pre-wrap;cursor:text;border-radius:8px;padding:5px;margin:0 -5px;min-height:36px;-webkit-tap-highlight-color:transparent}
+.entry-text-editable:active{background:#f4f7f5}
+.inline-editor{margin-top:8px}
+.inline-note-text{display:block;width:100%;min-height:130px;resize:vertical;border:1px solid #cbd8d1;border-radius:12px;padding:12px;font:14px/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:var(--ink);background:#fbfdfb;outline:none}
+.inline-note-text:focus{border-color:#6e9a85;box-shadow:0 0 0 3px #6e9a851c}
+.inline-editor-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.inline-save{background:#426b5b;color:white}
